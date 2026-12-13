@@ -1,12 +1,12 @@
-# paper-taste digest — 2026-12-12
+# paper-taste digest — 2026-12-13
 
 Ranked by heuristic quality × recency (10-day half-life). Scores are a first pass from metadata and abstracts; see [TASTE.md](TASTE.md) for the rubric an agent applies on top, and [AGENTS.md](AGENTS.md) to get recommendations matched to your own repos.
 
-## Papers (last 7 days, 2950 kept in the last 14)
+## Papers (last 7 days, 2953 kept in the last 14)
 
 1. **[Can Coding Agents Build Search Engines?](https://arxiv.org/abs/2612.16984)** — quality 69  
    Jianlyu Chen, Bingyu Yan, Haoran Jin et al. · 2026-12-10  
-   _why:_ negative results / limitations; contamination check; weights/data released; code released; 43 pages; HF daily papers: 31 upvotes  
+   _why:_ negative results / limitations; contamination check; weights/data released; code released; 43 pages; HF daily papers: 33 upvotes  
    > Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and…
 
 2. **[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](https://arxiv.org/abs/2612.15097)** — quality 62  
@@ -24,9 +24,9 @@ Ranked by heuristic quality × recency (10-day half-life). Scores are a first pa
    _why:_ ablations; reproduction / replication; code released; 34 pages; senior author (h-index 63)  
    > Frontier LLMs can execute deep mathematical reasoning, yet routinely become trapped in familiar "idea basins." We present Consensus-Gated Lateral Prompting (CG-Lateral), a reproducible black-box multi-agent protocol separating two complementary layers: (i)…
 
-5. **[Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval](https://arxiv.org/abs/2612.17335)** — quality 52  
+5. **[Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval](https://arxiv.org/abs/2612.17335)** — quality 53  
    Honggyu An, Mungyeom Kim, Minkyeong Jeon et al. · 2026-12-10  
-   _why:_ strong baselines; code released; HF daily papers: 27 upvotes  
+   _why:_ strong baselines; code released; HF daily papers: 29 upvotes  
    > Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant…
 
 6. **[Time-Series Foundation Models for Pre-Season Yield Forecasting in Data-Sparse Sub-Saharan Africa](https://arxiv.org/abs/2612.16959)** — quality 53  
@@ -44,74 +44,74 @@ Ranked by heuristic quality × recency (10-day half-life). Scores are a first pa
    _why:_ ablations; strong baselines; negative results / limitations; code released; accepted: Science  
    > Multi-UAV wildfire suppression at the wildland-urban interface demands context-aware protection of critical infrastructure under dynamic, multi-front threats. Optimization-driven and learning-based schedulers rely on numerical objectives and cannot interpret wildfire-event…
 
-9. **[Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity](https://arxiv.org/abs/2612.15336)** — quality 55  
+9. **[Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132)** — quality 52  
+   Kangye Ji, Lei Bai, Huanan Liu et al. · 2026-12-10  
+   _why:_ strong baselines; code released; HF daily papers: 23 upvotes  
+   > The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing…
+
+10. **[CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping](https://arxiv.org/abs/2612.17119)** — quality 52  
+   Jiaojiao Han, Zhenjie Wan, Xiujin Liu et al. · 2026-12-10  
+   _why:_ ablations; strong baselines; mechanistic / causal analysis; code released; HF daily papers: 5 upvotes  
+   > Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge. Recent agentic explainers tackle this problem by iterative…
+
+11. **[DONK: Multiplayer World Models with Generative World State](https://arxiv.org/abs/2612.17162)** — quality 52  
+   Guian Fang, Dongyue Lu, Shengju Qian et al. · 2026-12-10  
+   _why:_ code released; weights/data released; HF daily papers: 8 upvotes; senior author (h-index 55)  
+   > Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player's actions. Existing approaches either leave physical state implicit in visual features or separate its evolution from video generation through an…
+
+12. **[MobileRUA: An Agent Framework for Household Mobile Manipulation](https://arxiv.org/abs/2612.14377)** — quality 57  
+   Zetian Song, Yijin Wang, Qize Yu et al. · 2026-12-09  
+   _why:_ code released; weights/data released; HF daily papers: 33 upvotes; senior author (h-index 60); 17-author team  
+   > Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes…
+
+13. **[Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity](https://arxiv.org/abs/2612.15336)** — quality 55  
    Hanyun Cui, Fansen Meng, Yuan Meng et al. · 2026-12-09  
    _why:_ controlled experiments; code released; accepted: AAAI; HF daily papers: 15 upvotes  
    > Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward stream across heterogeneous modules, leaving the optimization…
 
-10. **[TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images](https://arxiv.org/abs/2612.13699)** — quality 59  
+14. **[TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images](https://arxiv.org/abs/2612.13699)** — quality 59  
    Xiaoyu Liu, Yongdong Luo, Yuhao Chen et al. · 2026-12-08  
    _why:_ code released; accepted: AAAI; HF daily papers: 37 upvotes  
    > Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed…
 
-11. **[Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents](https://arxiv.org/abs/2612.16981)** — quality 52  
+15. **[Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents](https://arxiv.org/abs/2612.16981)** — quality 52  
    Logan Cross, Stephanie C. Y. Chan, Davide Paglieri et al. · 2026-12-10  
    _why:_ strong baselines; controlled experiments; code released; 40 pages; senior author (h-index 51)  
    > Generative agents have demonstrated promising fidelity in simulating human behavior on lab experiments and surveys. But can such agents sustain coherent lives and psychological responses across an entire simulated town with real-world complexity? We introduce Concordia Island, a…
 
-12. **[Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132)** — quality 51  
-   Kangye Ji, Lei Bai, Huanan Liu et al. · 2026-12-10  
-   _why:_ strong baselines; code released; HF daily papers: 20 upvotes  
-   > The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing…
-
-13. **[MobileRUA: An Agent Framework for Household Mobile Manipulation](https://arxiv.org/abs/2612.14377)** — quality 57  
-   Zetian Song, Yijin Wang, Qize Yu et al. · 2026-12-09  
-   _why:_ code released; weights/data released; HF daily papers: 30 upvotes; senior author (h-index 60); 17-author team  
-   > Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes…
-
-14. **[DONK: Multiplayer World Models with Generative World State](https://arxiv.org/abs/2612.17162)** — quality 51  
-   Guian Fang, Dongyue Lu, Shengju Qian et al. · 2026-12-10  
-   _why:_ code released; weights/data released; HF daily papers: 7 upvotes; senior author (h-index 55)  
-   > Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player's actions. Existing approaches either leave physical state implicit in visual features or separate its evolution from video generation through an…
-
-15. **[CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping](https://arxiv.org/abs/2612.17119)** — quality 51  
-   Jiaojiao Han, Zhenjie Wan, Xiujin Liu et al. · 2026-12-10  
-   _why:_ ablations; strong baselines; mechanistic / causal analysis; code released; HF daily papers: 4 upvotes  
-   > Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge. Recent agentic explainers tackle this problem by iterative…
-
-16. **[Nanolize Code with Agents](https://arxiv.org/abs/2612.10354)** — quality 65  
-   Yukang Chen, Weian Mao, Yi Ge et al. · 2026-12-07  
-   _why:_ strong baselines; multiple benchmarks; code released; HF daily papers: 25 upvotes; senior author (h-index 61); shared on X by 1 account  
-   > Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify…
+16. **[Flow Model Post-Training as Representation Distribution Matching](https://arxiv.org/abs/2612.16508)** — quality 52  
+   Lan Feng, Peter Karkus, Maximilian Igl et al. · 2026-12-10  
+   _why:_ multiple benchmarks; code released; HF daily papers: 2 upvotes; senior author (h-index 82)  
+   > Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We propose FlowRDM, a unified framework that formulates flow-model post-training as…
 
 17. **[Into the Continuum: Efficient Semi-Continuous Diffusion LLMs](https://arxiv.org/abs/2612.16310)** — quality 52  
    Xinyang Zhou, Zigeng Chen, Qi Li et al. · 2026-12-10  
-   _why:_ mechanistic / causal analysis; code released; weights/data released; HF daily papers: 21 upvotes  
+   _why:_ mechanistic / causal analysis; code released; weights/data released; HF daily papers: 23 upvotes  
    > Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training. We present Semi-Continuous Diffusion Language Model (SC-dLLM), the first low-data…
 
-18. **[A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic Congruence Indexing](https://arxiv.org/abs/2612.16054)** — quality 52  
+18. **[Nanolize Code with Agents](https://arxiv.org/abs/2612.10354)** — quality 65  
+   Yukang Chen, Weian Mao, Yi Ge et al. · 2026-12-07  
+   _why:_ strong baselines; multiple benchmarks; code released; HF daily papers: 26 upvotes; senior author (h-index 61); shared on X by 1 account  
+   > Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify…
+
+19. **[A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic Congruence Indexing](https://arxiv.org/abs/2612.16054)** — quality 52  
    Christian Efraín Maldonado-Sifuentes, Olga Kolesnikova, Grigori Sidorov et al. · 2026-12-10  
    _why:_ ablations; variance / significance; theory; mechanistic / causal analysis; code released  
    > Retrieval-Augmented Generation (RAG) with local language models faces a structural trade-off: flat lexical chunking preserves surface wording on single-document lookup but loses n-ary clinical co-occurrence and cross-study synthesis, whereas pairwise knowledge graphs fragment…
 
-19. **[LEO-Gaussian: Structure-First Lagrangian-Eulerian Radiative Gaussian Splatting for Continuous-Time Tomographic Reconstruction](https://arxiv.org/abs/2612.16541)** — quality 50  
+20. **[MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](https://arxiv.org/abs/2612.16918)** — quality 50  
+   Weiyu Zhao, Haozhe Xie, Shuo Yang et al. · 2026-12-10  
+   _why:_ contamination check; code released; HF daily papers: 38 upvotes  
+   > Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through…
+
+21. **[LEO-Gaussian: Structure-First Lagrangian-Eulerian Radiative Gaussian Splatting for Continuous-Time Tomographic Reconstruction](https://arxiv.org/abs/2612.16541)** — quality 50  
    Kaiyu Guo, Liang Zhao, Biao Wang et al. · 2026-12-10  
    _why:_ strong baselines; controlled experiments; contamination check; code released; accepted: AAAI  
    > Dynamic tomographic reconstruction from sparse projections is highly ill-posed: expressive deformation fields can match measurements while drifting anatomically over time. We propose LEO-Gaussian, a structure-first Lagrangian-Eulerian radiative Gaussian model that allocates…
 
-20. **[Flow Model Post-Training as Representation Distribution Matching](https://arxiv.org/abs/2612.16508)** — quality 50  
-   Lan Feng, Peter Karkus, Maximilian Igl et al. · 2026-12-10  
-   _why:_ multiple benchmarks; code released; HF daily papers: 1 upvotes; senior author (h-index 82)  
-   > Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We propose FlowRDM, a unified framework that formulates flow-model post-training as…
-
-21. **[MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](https://arxiv.org/abs/2612.16918)** — quality 50  
-   Weiyu Zhao, Haozhe Xie, Shuo Yang et al. · 2026-12-10  
-   _why:_ contamination check; code released; HF daily papers: 36 upvotes  
-   > Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through…
-
 22. **[Casual Exo2Ego: From Third-Person Recordings to First-Person Videos](https://arxiv.org/abs/2612.16424)** — quality 50  
    Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu et al. · 2026-12-10  
-   _why:_ code released; HF daily papers: 20 upvotes; senior author (h-index 66)  
+   _why:_ code released; HF daily papers: 23 upvotes; senior author (h-index 66)  
    > Generating a first-person video from a casual third-person recording requires showing the same activity from a very different viewpoint. This task becomes especially challenging when the recording camera moves. To address this challenge, we introduce Casual Exo2Ego, a framework…
 
 23. **[RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://arxiv.org/abs/2612.12838)** — quality 57  
@@ -126,7 +126,7 @@ Ranked by heuristic quality × recency (10-day half-life). Scores are a first pa
 
 25. **[Understanding and Harnessing Latent Knowledge in Large Foundation Models](https://arxiv.org/abs/2612.17246)** — quality 48  
    Fei Shen, Linrui Xu, Chuancheng Shi et al. · 2026-12-10  
-   _why:_ code released; HF daily papers: 86 upvotes  
+   _why:_ code released; HF daily papers: 90 upvotes  
    > Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent…
 
 
@@ -154,7 +154,7 @@ Ranked by heuristic quality × recency (10-day half-life). Scores are a first pa
 
 5. **[Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)** — quality 52  
    OpenAI · 2026-12-11  
-   _why:_ mechanistic / causal analysis; source tier 3; shared on X by 26 accounts; Hacker News: 1 submission, 1681 points; in newsletters: AINews  
+   _why:_ mechanistic / causal analysis; source tier 3; shared on X by 26 accounts; Hacker News: 1 submission, 1737 points; in newsletters: AINews, DAIR.AI  
    > We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
 
 6. **[Research Shaping the Future of AI: Microsoft at NeurIPS 2026](https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/)** — quality 53  
@@ -169,7 +169,7 @@ Ranked by heuristic quality × recency (10-day half-life). Scores are a first pa
 
 8. **[AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)** — quality 54  
    Google DeepMind · 2026-12-10  
-   _why:_ mechanistic / causal analysis; source tier 2; Hacker News: 1 submission, 318 points  
+   _why:_ mechanistic / causal analysis; source tier 2; Hacker News: 1 submission, 322 points  
    > AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.
 
 9. **[10 years: From a landmark paper to one million AI eye screenings](https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/)** — quality 50  
@@ -179,7 +179,7 @@ Ranked by heuristic quality × recency (10-day half-life). Scores are a first pa
 
 10. **[Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)** — quality 64  
    UK AI Security Institute · 2026-12-08  
-   _why:_ strong baselines; negative results / limitations; source tier 1; Hacker News: 1 submission, 461 points  
+   _why:_ strong baselines; negative results / limitations; source tier 1; Hacker News: 1 submission, 463 points  
    > Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges | AISI Work Read the Frontier AI Trends Report Please enable javascript for this website. A A About Research Grants Blog Contact Careers Home About Research Grants Blog Careers Blog Cyber & Autonomous…
 
 11. **[Advice for new people in ML](https://www.interconnects.ai/p/advice-for-new-people-in-ml)** — quality 47  
@@ -207,22 +207,22 @@ Ranked by heuristic quality × recency (10-day half-life). Scores are a first pa
 
 3. **[Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)** — quality 52  
    OpenAI · 2026-12-11  
-   _why:_ mechanistic / causal analysis; source tier 3; shared on X by 26 accounts; Hacker News: 1 submission, 1681 points; in newsletters: AINews  
+   _why:_ mechanistic / causal analysis; source tier 3; shared on X by 26 accounts; Hacker News: 1 submission, 1737 points; in newsletters: AINews, DAIR.AI  
    > We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
 
 4. **[AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)** — quality 54  
    Google DeepMind · 2026-12-10  
-   _why:_ mechanistic / causal analysis; source tier 2; Hacker News: 1 submission, 318 points  
+   _why:_ mechanistic / causal analysis; source tier 2; Hacker News: 1 submission, 322 points  
    > AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.
 
 5. **[Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)** — quality 64  
    UK AI Security Institute · 2026-12-08  
-   _why:_ strong baselines; negative results / limitations; source tier 1; Hacker News: 1 submission, 461 points  
+   _why:_ strong baselines; negative results / limitations; source tier 1; Hacker News: 1 submission, 463 points  
    > Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges | AISI Work Read the Frontier AI Trends Report Please enable javascript for this website. A A About Research Grants Blog Contact Careers Home About Research Grants Blog Careers Blog Cyber & Autonomous…
 
 6. **[Nanolize Code with Agents](https://arxiv.org/abs/2612.10354)** — quality 65  
    Yukang Chen, Weian Mao, Yi Ge et al. · 2026-12-07  
-   _why:_ strong baselines; multiple benchmarks; code released; HF daily papers: 25 upvotes; senior author (h-index 61); shared on X by 1 account  
+   _why:_ strong baselines; multiple benchmarks; code released; HF daily papers: 26 upvotes; senior author (h-index 61); shared on X by 1 account  
    > Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify…
 
 7. **[vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB](https://vllm.ai/blog/2026-12-07-sleep-whole-gpu)** — quality 64  
