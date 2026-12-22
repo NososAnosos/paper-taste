@@ -24,6 +24,16 @@ def log(msg):
     print(msg, file=sys.stderr, flush=True)
 
 
+def _retry_wait(err, attempt, retries, backoff):
+    """Exponential backoff, or the server's Retry-After if longer (capped so one host can't stall a run)."""
+    wait = backoff * 2 ** attempt
+    try:
+        asked = int(err.headers["Retry-After"])
+    except (AttributeError, KeyError, TypeError, ValueError):  # not an HTTP error, no header, or a date
+        return wait
+    return max(wait, min(asked, backoff * 2 ** (retries - 1)))
+
+
 def http_get(url, data=None, headers=None, timeout=45, retries=3, backoff=5):
     hdrs = {"User-Agent": UA, **(headers or {})}
     for attempt in range(retries):
@@ -35,7 +45,7 @@ def http_get(url, data=None, headers=None, timeout=45, retries=3, backoff=5):
             code = getattr(e, "code", None)
             if code in (400, 401, 403, 404, 410) or attempt == retries - 1:
                 raise
-            time.sleep(backoff * (attempt + 1))
+            time.sleep(_retry_wait(e, attempt, retries, backoff))
 
 
 def parse_date(s):
@@ -63,6 +73,11 @@ def parse_date(s):
 
 # ---------- arXiv ----------
 
+def _arxiv_get(params):
+    # arXiv rate limits (429) outlast short retries: wait 30, 60, then 120 s
+    return http_get(f"https://export.arxiv.org/api/query?{params}", timeout=90, retries=4, backoff=30)
+
+
 def fetch_arxiv(categories, since, page=500, max_pages=30):
     """All v1 submissions in `categories` published at or after `since`, newest first."""
     query = " OR ".join(f"cat:{c}" for c in categories)
@@ -74,7 +89,7 @@ def fetch_arxiv(categories, since, page=500, max_pages=30):
         })
         entries = []
         for attempt in range(3):  # the API occasionally returns an empty page mid-listing
-            root = ET.fromstring(http_get(f"https://export.arxiv.org/api/query?{params}", timeout=90))
+            root = ET.fromstring(_arxiv_get(params))
             entries = root.findall(f"{ATOM}entry")
             if entries:
                 break
@@ -100,7 +115,7 @@ def fetch_arxiv_ids(ids, since=None):
     items = []
     for k in range(0, len(ids), 100):
         params = urllib.parse.urlencode({"id_list": ",".join(ids[k:k + 100]), "max_results": 100})
-        root = ET.fromstring(http_get(f"https://export.arxiv.org/api/query?{params}", timeout=90))
+        root = ET.fromstring(_arxiv_get(params))
         for e in root.findall(f"{ATOM}entry"):
             if e.findtext(f"{ATOM}published"):
                 it = _arxiv_entry(e)

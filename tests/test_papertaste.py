@@ -4,6 +4,7 @@ import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
+from urllib.error import HTTPError
 
 from papertaste import fetch, pipeline, recommend, score, social, xsource
 
@@ -110,6 +111,35 @@ class FetchTest(unittest.TestCase):
         self.assertEqual([i["title"] for i in first], ["Post a"])  # site suffix stripped
         self.assertEqual(len([k for k in seen if k.startswith("blog:")]), 16)
         self.assertEqual([i["title"] for i in second], ["Post a"])  # undated backlog never resurfaces as new
+
+
+class RetryTest(unittest.TestCase):
+    def waits(self, call, code=429, headers=None, failures=99):
+        """Seconds slept while `call` runs against a server that fails `failures` times, and its result."""
+        ok = mock.MagicMock()
+        ok.__enter__.return_value.read.return_value = b"ok"
+        effects = [HTTPError("u", code, "", headers or {}, None) for _ in range(failures)] + [ok]
+        with mock.patch.object(fetch.urllib.request, "urlopen", side_effect=effects), \
+                mock.patch.object(fetch.time, "sleep") as sleep:
+            try:
+                result = call()
+            except HTTPError as e:
+                result = e.code
+        return [c.args[0] for c in sleep.call_args_list], result
+
+    def test_arxiv_backs_off_exponentially(self):
+        self.assertEqual(self.waits(lambda: fetch._arxiv_get("q")), ([30, 60, 120], 429))
+        self.assertEqual(self.waits(lambda: fetch._arxiv_get("q"), failures=3), ([30, 60, 120], b"ok"))
+
+    def test_retry_after(self):
+        def get():
+            return fetch.http_get("https://example.com", retries=3, backoff=5)
+        self.assertEqual(self.waits(get, headers={"Retry-After": "12"})[0], [12, 12])
+        self.assertEqual(self.waits(get, headers={"Retry-After": "3600"})[0], [20, 20])  # capped
+        self.assertEqual(self.waits(get, headers={"Retry-After": "Tue, 22 Dec 2026 11:00:00 GMT"})[0], [5, 10])
+
+    def test_permanent_errors_do_not_retry(self):
+        self.assertEqual(self.waits(lambda: fetch._arxiv_get("q"), code=404), ([], 404))
 
 
 class XTest(unittest.TestCase):
