@@ -1,256 +1,256 @@
-# paper-taste digest — 2026-12-21
+# paper-taste digest — 2026-12-23
 
 Ranked by heuristic quality × recency (10-day half-life). Scores are a first pass from metadata and abstracts; see [TASTE.md](TASTE.md) for the rubric an agent applies on top, and [AGENTS.md](AGENTS.md) to get recommendations matched to your own repos.
 
-## Papers (last 7 days, 2851 kept in the last 14)
+## Papers (last 7 days, 3078 kept in the last 14)
 
-1. **[Benchmarking Embodied Fluid Intelligence](https://arxiv.org/abs/2612.29393)** — quality 64  
-   Boyang Deng, Carl Vondrick, Raja Giryes et al. · 2026-12-17  
-   _why:_ mechanistic / causal analysis; code released; accepted: ICLR; HF daily papers: 12 upvotes; senior author (h-index 116)  
-   > We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in…
+1. **[Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/abs/2612.37744)** — quality 61  
+   Chongjun Tu, Wei Cheng, Peng Ye et al. · 2026-12-22  
+   _why:_ strong baselines; code released; weights/data released; 45 pages; HF daily papers: 29 upvotes  
+   > Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained…
 
-2. **[Recurva: Explicit Recursive Self-Improvement via Nested Loops](https://arxiv.org/abs/2612.29132)** — quality 64  
-   Yilong Xu, Zilin Wang, Hangyu Ran et al. · 2026-12-17  
-   _why:_ strong baselines; mechanistic / causal analysis; reproduction / replication; contamination check; code released; HF daily papers: 54 upvotes  
-   > Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system…
+2. **[BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout](https://arxiv.org/abs/2612.35410)** — quality 64  
+   Xintian Li, Zhishuai Zhang, Lu Jie · 2026-12-21  
+   _why:_ mechanistic / causal analysis; negative results / limitations; contamination check; code released; HF daily papers: 25 upvotes  
+   > Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet "verified" agent layouts can still fail or degrade severely under layout-dependent and reliability…
 
-3. **[Delta3R: Delta Memory for Streaming 3D Reconstruction](https://arxiv.org/abs/2612.31363)** — quality 56  
-   Yang Liu, Zhenwei Wang, Yijia Guo et al. · 2026-12-18  
-   _why:_ code released; 25 pages; HF daily papers: 44 upvotes  
-   > Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To…
+3. **[WorkX: A Privacy-first and Cost-efficient AI Assistant](https://arxiv.org/abs/2612.36899)** — quality 60  
+   DreamX Team, Yong Wang, Xiangxiang Chu et al. · 2026-12-22  
+   _why:_ strong baselines; code released; HF daily papers: 86 upvotes  
+   > As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex,…
 
-4. **[WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://arxiv.org/abs/2612.29238)** — quality 59  
-   Juanxi Tian, Jiadong Hou, Xin Lin et al. · 2026-12-17  
-   _why:_ code released; 74 pages; HF daily papers: 60 upvotes; senior author (h-index 66); 17-author team  
-   > World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D…
+4. **[Where Thought Meets the World: Anatomy of Embodied Agent Harnesses](https://arxiv.org/abs/2612.33998)** — quality 62  
+   Runyang Xia, Ziyi Zhang, Zihan Zhang et al. · 2026-12-21  
+   _why:_ mechanistic / causal analysis; negative results / limitations; code released; 71 pages; HF daily papers: 25 upvotes; 32-author team  
+   > Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime…
 
-5. **[PITA: Unified Multimodal Flow Modeling in Raw Pixel Space](https://arxiv.org/abs/2612.30448)** — quality 55  
-   Yi Zhang, Run Luo, Xiaohao Liu et al. · 2026-12-18  
-   _why:_ strong baselines; code released; 50 pages; HF daily papers: 14 upvotes  
-   > Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This design imposes a single-encoder trade-off between spatial structure and semantics,…
+5. **[Exploiting Complementary Item Information for Generative Recommendation](https://arxiv.org/abs/2612.35385)** — quality 59  
+   Zhongjin Zhang, Cong Fu, Jiazhi Xia · 2026-12-21  
+   _why:_ strong baselines; controlled experiments; negative results / limitations; code released; HF daily papers: 15 upvotes  
+   > Semantic IDs (SIDs) compress continuous item representations into discrete codes for generative recommendation. However, relying solely on a single SID limits the information available for prediction in two respects: a single SID space struggles to capture diverse item…
 
-6. **[Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction](https://arxiv.org/abs/2612.29005)** — quality 57  
-   Junjie Chen, Yanbin Hao, Pengyu Liu et al. · 2026-12-17  
-   _why:_ strong baselines; negative results / limitations; contamination check; code released; HF daily papers: 43 upvotes  
-   > In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic…
+6. **[CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation](https://arxiv.org/abs/2612.34071)** — quality 60  
+   Yongwei Chen, Zexin He, Zhi Hou et al. · 2026-12-21  
+   _why:_ ablations; strong baselines; code released; HF daily papers: 39 upvotes  
+   > Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the…
 
-7. **[TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents](https://arxiv.org/abs/2612.28863)** — quality 57  
-   Hengjie Zhu, Yongxin Wang, Dayan Wu et al. · 2026-12-17  
-   _why:_ strong baselines; negative results / limitations; code released; HF daily papers: 30 upvotes  
-   > Modern software and terminal agents are post-trained and evaluated inside uniform "greenhouse" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce…
+7. **[Scalable Supervised Optimal Transport of Gaussian Mixture Models](https://arxiv.org/abs/2612.37146)** — quality 53  
+   Damin Kühn, Michael T. Schaub · 2026-12-22  
+   _why:_ strong baselines; mechanistic / causal analysis; reproduction / replication; code released; accepted: NeurIPS  
+   > Optimal Transport (OT) distances between probability distributions depend critically on the ground metric, which defines the cost of moving mass between observations. In high-dimensional settings, fixed ground metrics like the Euclidean distance can make OT distances reflect…
 
-8. **[Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation](https://arxiv.org/abs/2612.29327)** — quality 56  
-   Sambal Shikhar, Lee Ming Xiang, Zhaksylyk Kabashev et al. · 2026-12-17  
-   _why:_ weights/data released; code released; accepted: ICLR; 64 pages; HF daily papers: 4 upvotes; senior author (h-index 40)  
-   > Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this…
+8. **[MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593)** — quality 56  
+   Chang Nie, Xiaoyu Liu, Yuhao Ji et al. · 2026-12-21  
+   _why:_ strong baselines; code released; HF daily papers: 66 upvotes  
+   > Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o…
 
-9. **[AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?](https://arxiv.org/abs/2612.29408)** — quality 55  
-   Hanoona Rasheed, Mohammed Irfan Kurpath, Mohamed Atef Abouelhadid et al. · 2026-12-17  
-   _why:_ strong baselines; code released; HF daily papers: 49 upvotes; 15-author team  
-   > Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable…
+9. **[ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?](https://arxiv.org/abs/2612.33947)** — quality 58  
+   Deyao Hong, Yixuan Shi, Yuchun Chen et al. · 2026-12-21  
+   _why:_ ablations; code released; HF daily papers: 17 upvotes; 33-author team; shared on X by 1 account  
+   > Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict…
 
-10. **[DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising](https://arxiv.org/abs/2612.29037)** — quality 54  
-   Yuanhao Guo, Junhao Tan, Hejun Zhang et al. · 2026-12-17  
-   _why:_ strong baselines; code released; 28 pages; HF daily papers: 21 upvotes  
-   > Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a…
+10. **[LITHE: Lattice-Indexed Twin Hadamard Encoding for Diffusion Personalization](https://arxiv.org/abs/2612.36193)** — quality 52  
+   Jian Jiang, Oya Celiktutan, Yaohui Wang et al. · 2026-12-22  
+   _why:_ strong baselines; code released; weights/data released; accepted: NeurIPS; 54 pages  
+   > Diffusion personalization services maintain growing catalogues of LoRA adapters, but GPU memory limits how many can stay resident (about 150 rank-16 adapters on an A100 80 GB GPU running FLUX.1-dev). We introduce LITHE, a LoRA-compatible deployment representation that stores…
 
-11. **[VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation](https://arxiv.org/abs/2612.26190)** — quality 59  
-   Seohyun Lee, Dohwan Ko, Jihwan Park et al. · 2026-12-16  
-   _why:_ negative results / limitations; code released; HF daily papers: 21 upvotes  
-   > Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate…
+11. **[Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality](https://arxiv.org/abs/2612.33656)** — quality 57  
+   Maria Ivanova, Vitaly Kadulin, Dmitrii Babaev · 2026-12-20  
+   _why:_ strong baselines; code released; HF daily papers: 91 upvotes  
+   > Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured…
 
-12. **[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://arxiv.org/abs/2612.27220)** — quality 57  
-   Or Tal, Yossi Adi · 2026-12-16  
-   _why:_ strong baselines; human evaluation; contamination check; code released; 27 pages; HF daily papers: 17 upvotes  
-   > In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals…
+12. **[LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans](https://arxiv.org/abs/2612.34577)** — quality 54  
+   Yuheng Liu, Yuelin Xin, Baihan Yang et al. · 2026-12-21  
+   _why:_ reproduction / replication; code released; HF daily papers: 44 upvotes  
+   > We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor…
 
-13. **[COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks](https://arxiv.org/abs/2612.27404)** — quality 57  
-   Jin Hyeon Kim, Seonghu Jeon, Hyunkoo Lee et al. · 2026-12-16  
-   _why:_ code released; 34 pages; HF daily papers: 50 upvotes; senior author (h-index 131); 23-author team  
-   > Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free…
+13. **[Intent2Query: From Natural Language Intent to Executable Spatiotemporal Queries for Multi-Agent Trajectory Retrieval](https://arxiv.org/abs/2612.36222)** — quality 52  
+   Xia Wang, Ziyan An, Meiyi Ma et al. · 2026-12-22  
+   _why:_ strong baselines; variance / significance; code released; accepted: ICLR; 30 pages  
+   > Retrieving meaningful spatiotemporal trajectories from large-scale driving data is essential for analyzing traffic behaviors and improving autonomous systems, yet multi-agent interactions evolving over continuous space and time make retrieval difficult. Existing systems lack…
 
-14. **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** — quality 57  
-   Arena Team, Anastasios N. Angelopoulos, Kai-Wei Chang et al. · 2026-12-16  
-   _why:_ mechanistic / causal analysis; reproduction / replication; weights/data released; senior author (h-index 165); 18-author team; shared on X by 1 account  
-   > How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI agents. To…
+14. **[AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](https://arxiv.org/abs/2612.37602)** — quality 49  
+   Wangyu Feng, Ziyu Chen, Zheyuan Yang et al. · 2026-12-22  
+   _why:_ contamination check; code released; HF daily papers: 19 upvotes  
+   > We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with…
 
-15. **[Structure as State, Not Skip: Bridging Semantic Representation and Structural Detail for 3D Medical Image Segmentation](https://arxiv.org/abs/2612.28922)** — quality 53  
-   Peibo Song, Xiaotian Xue, Jinshuo Zhang et al. · 2026-12-17  
-   _why:_ strong baselines; multiple benchmarks; variance / significance; code released; accepted: ICLR; 34 pages  
-   > Transformer-based architectures have become widespread in 3D medical image segmentation, yet their gains over strong convolutional baselines remain limited. We trace this mismatch to a representation-structure dilemma: skip connections preserve structure but let information…
+15. **[CMM-Adapter: Cross-Modal Mixture of Adapters for RGB-X Semantic Segmentation](https://arxiv.org/abs/2612.36613)** — quality 50  
+   Jinpeng Chen, Lingfeng Wang, Weiqing Min et al. · 2026-12-22  
+   _why:_ mechanistic / causal analysis; negative results / limitations; code released; accepted: AAAI  
+   > RGB-X semantic segmentation addresses the limitation of RGB-only methods under adverse conditions by incorporating complementary modalities. Adapter-based methods emerge as a compelling solution to RGB-X semantic segmentation. However, existing cross-modal interactive adapters,…
 
-16. **[Joint Discrete Diffusion](https://arxiv.org/abs/2612.29437)** — quality 52  
-   Andreas Bjerregaard, Ole Winther · 2026-12-17  
-   _why:_ code released; accepted: ICLR; HF daily papers: 5 upvotes; senior author (h-index 70)  
-   > Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete…
+16. **[KV Thickets: Task Experts from Random Prefix-Cache Perturbations](https://arxiv.org/abs/2612.37173)** — quality 50  
+   Liyao Wu, Gutao Tao, Ruixuan Zhang et al. · 2026-12-22  
+   _why:_ strong baselines; model-scale sweep; code released; accepted: ICLR  
+   > Neural Thickets (NT) reveals dense populations of task experts (candidates that outperform the baseline on a given task) around model weights, but whether weight space is unique in this respect remains unknown. We therefore introduce KV Thickets, which searches the neighborhood…
 
-17. **[StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching](https://arxiv.org/abs/2612.29130)** — quality 52  
-   Israel Ben David, Noam Issachar, Matan Levy et al. · 2026-12-17  
-   _why:_ strong baselines; mechanistic / causal analysis; code released; HF daily papers: 25 upvotes  
-   > Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key…
+17. **[When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](https://arxiv.org/abs/2612.35476)** — quality 52  
+   Baiyang Dai, Yuanda Xu · 2026-12-21  
+   _why:_ strong baselines; mechanistic / causal analysis; contamination check; code released; HF daily papers: 5 upvotes  
+   > Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside…
 
-18. **[Preserving Identity: A Near-Free Lunch in Ultra-Low-Rate Face Compression](https://arxiv.org/abs/2612.30169)** — quality 50  
-   Jooyoung Lee, Yeongwoong Kim, Seong-Jun Bae et al. · 2026-12-18  
-   _why:_ controlled experiments; contamination check; code released; accepted: ICLR  
-   > Generative codecs enable image compression at ultra-low bitrates, but on faces they exhibit identity drift: the reconstruction is perceptually plausible yet depicts a different person, a failure that standard fidelity/perceptual metrics do not capture. We build a face codec on a…
+18. **[Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents](https://arxiv.org/abs/2612.35146)** — quality 53  
+   Chubin Zhang, Zhibin Wang, He Zhu et al. · 2026-12-21  
+   _why:_ strong baselines; code released; HF daily papers: 15 upvotes  
+   > We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and…
 
-19. **[PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072)** — quality 52  
-   Zigeng Chen, Zhenxiong Tan, Ruonan Yu et al. · 2026-12-17  
-   _why:_ negative results / limitations; code released; HF daily papers: 49 upvotes  
-   > Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from…
+19. **[PriorAdapt: A Design Space for Reliability-Aware Prior Conditioning in Medical Image Segmentation](https://arxiv.org/abs/2612.35931)** — quality 52  
+   Chengyin Li, Qisheng He, Doris N. Rusu et al. · 2026-12-21  
+   _why:_ strong baselines; variance / significance; code released; accepted: AAAI  
+   > Patient-specific mask priors are increasingly available in adaptive medical segmentation, but their deployment-time reliability is non-stationary: a prior may be accurate for one case and stale, misregistered, or absent for the next. This exposes a safety-floor problem (prior…
 
-20. **[Thanks for Failing: Better Test-Time Search from Wrong Attempts](https://arxiv.org/abs/2612.21487)** — quality 65  
-   Zirui Wang, Shishir G. Patil, Han Zhang et al. · 2026-12-14  
-   _why:_ model-scale sweep; controlled experiments; negative results / limitations; code released; HF daily papers: 57 upvotes; 15-author team  
-   > Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout…
+20. **[Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity](https://arxiv.org/abs/2612.35267)** — quality 52  
+   Zahra Dehghanighobadi, Kilian Rueß, Jarno Tuominen et al. · 2026-12-21  
+   _why:_ strong baselines; contamination check; code released; 56 pages; HF daily papers: 3 upvotes  
+   > One psychological account defines creativity as constrained problem solving, shaped by five situational factors: pressure, pleasure, opportunity, prototypes (earlier works to imitate and transform), and helpers. Current creativity benchmarks for large language models (LLMs) vary…
 
-21. **[Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](https://arxiv.org/abs/2612.26075)** — quality 56  
-   Junwei Chen, Jinrui Zhang, Zhiyuan Qi et al. · 2026-12-16  
-   _why:_ strong baselines; controlled experiments; code released; 31 pages; HF daily papers: 43 upvotes  
-   > Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent…
+21. **[LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents](https://arxiv.org/abs/2612.34811)** — quality 52  
+   Yixiang Zhu, Chenxi Xu, Jiangtao Xu et al. · 2026-12-21  
+   _why:_ model-scale sweep; variance / significance; code released; weights/data released  
+   > Robot-use agents (RUAs) use vision-language models (VLMs) to write manipulation code, but run open-loop once motion starts, leaving robots blind to disturbances and deaf to speech. Existing work leaves this gap open: faster planners stay open-loop, prior monitors emit bare stops…
 
-22. **[What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models](https://arxiv.org/abs/2612.29446)** — quality 50  
-   Ritesh Thawkar, Sara Ghaboura, Omkar Thawakar et al. · 2026-12-17  
-   _why:_ code released; accepted: ICLR; HF daily papers: 9 upvotes; senior author (h-index 40)  
-   > In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined "golden…
+22. **[Homogeneous Autoencoders: Magnitude-Preserving Representation Learning](https://arxiv.org/abs/2612.34479)** — quality 53  
+   Ashley Turner · 2026-12-21  
+   _why:_ strong baselines; theory; contamination check; code released; accepted: ICLR  
+   > Standard nonlinear dimension-reduction methods do not in general guarantee preservation of observation magnitude, limiting their use in magnitude-sensitive tasks such as extreme-value analysis. We introduce the Homogeneous Autoencoder (HAE), whose encoder preserves a prescribed…
 
-23. **[In-Context Learning as a Rehearsal of Recovery for Depth Pruning](https://arxiv.org/abs/2612.29360)** — quality 50  
-   Geewook Kim, Sangdoo Yun · 2026-12-17  
-   _why:_ strong baselines; code released; HF daily papers: 13 upvotes; senior author (h-index 40)  
-   > Depth pruning removes whole transformer blocks and then repairs the model. Existing criteria choose the blocks by the damage a removal does before repair. But they cannot tell which of two equally damaging removals repair will undo, because that depends on whether the remaining…
+23. **[PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?](https://arxiv.org/abs/2612.33171)** — quality 56  
+   Zhengxiang Cheng, Ruixuan Jia, Yuanning Feng et al. · 2026-12-20  
+   _why:_ strong baselines; contamination check; code released; accepted: ICLR; HF daily papers: 4 upvotes  
+   > AI agents are increasingly used to post-train models, yet existing benchmarks optimize one benchmark per run, measure compute in wall-clock time, and detect contamination only after training. We introduce PostTrainBench-Pro, which evaluates whether agents can improve a model's…
 
-24. **[A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation](https://arxiv.org/abs/2612.29594)** — quality 50  
-   Seong Woo Ahn, José Lucas De Melo Costa, Alessandro Leite et al. · 2026-12-17  
-   _why:_ mechanistic / causal analysis; code released; weights/data released; accepted: ICLR; 71 pages  
-   > Observational causal discovery usually identifies an equivalence class of causal graphs rather than a unique graph. In applied settings, background or expert knowledge can further constrain uncertain edge orientations, after which sound orientation rules propagate their logical…
+24. **[Temporal Wave Intelligence: Damped Complex Resonators and Phase-Coherent Attention for Language Models Without Positional Embeddings](https://arxiv.org/abs/2612.34766)** — quality 52  
+   Dejan Dodić, Srđan Jovković, Dejan Blagojević · 2026-12-21  
+   _why:_ ablations; model-scale sweep; reproduction / replication; code released; 31 pages  
+   > Positional encodings of Transformers either fail beyond the training length or impose one fixed distance penalty on every input. We introduce Temporal Wave Intelligence (TWI), a decoder without positional embeddings. Each block feeds the sequence through damped complex…
 
-25. **[PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?](https://arxiv.org/abs/2612.31262)** — quality 47  
-   Shangxu Ren, Qiguang Chen, Yao Lai et al. · 2026-12-18  
-   _why:_ mechanistic / causal analysis; HF daily papers: 28 upvotes  
-   > While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing…
+25. **[lit-acquisition: An Open Multi-source Multilingual Biomedical Literature Acquisition System and Multi-Truth Coverage Study](https://arxiv.org/abs/2612.36477)** — quality 49  
+   Zhengshuai Yang, Changyun Li, Guihu Zhao · 2026-12-22  
+   _why:_ ablations; strong baselines; code released; weights/data released  
+   > Variant classification in clinical genetics (e.g., ACMG/AMP) requires assembling evidence scattered across publisher databases, preprint servers, regional archives, and non-English journals. We present lit-acquisition, an open-source pipeline unifying 18+ providers behind one…
 
 
 ## Blog posts & lab write-ups (last 14 days)
 
-1. **[Progress on FlashProve: New features and improved efficiency](https://www.anthropic.com/research/progress-on-flashprove)** — quality 76  
+1. **[Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter)** — quality 61  
+   Anthropic Research · 2026-12-22  
+   _why:_ mechanistic / causal analysis; reproduction / replication; long-form (33k chars); source tier 1  
+   > In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the…
+
+2. **[How AI is changing AI research](https://www.anthropic.com/research/ai-changing-ai-research)** — quality 65  
+   Anthropic Research · 2026-12-21  
+   _why:_ strong baselines; variance / significance; negative results / limitations; long-form (50k chars); source tier 1  
+   > We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.
+
+3. **[Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)** — quality 55  
+   METR · 2026-12-22  
+   _why:_ mechanistic / causal analysis; negative results / limitations; long-form (268k chars); source tier 1; shared on X by 1 account; Hacker News: 1 submission, 145 points ⚠ near-duplicate of a recent item (sim 0.65)  
+   > Download PDF Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal ; for this report, we elected to focus on four of the five questions in that scope ( details ).…
+
+4. **[Exploiting Activation Sparsity in Amazon Ergo](https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity)** — quality 56  
+   vLLM · 2026-12-22  
+   _why:_ variance / significance; source tier 2; shared on X by 1 account  
+   > Ergo’s ReLU² activations let specialized vLLM kernels skip unused expert weights, speeding up memory-bound decode by up to 16% on Hopper and Blackwell GPUs.
+
+5. **[Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude)** — quality 58  
+   Anthropic Research · 2026-12-21  
+   _why:_ source tier 1; shared on X by 4 accounts  
+   > We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.
+
+6. **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** — quality 52  
+   Google DeepMind · 2026-12-22  
+   _why:_ source tier 2; shared on X by 2 accounts  
+   > An early assessment of Google DeepMind’s built-in security oversight agent.
+
+7. **[Progress on FlashProve: New features and improved efficiency](https://www.anthropic.com/research/progress-on-flashprove)** — quality 76  
    Anthropic Research · 2026-12-17  
-   _why:_ theory; reproduction / replication; negative results / limitations; weights/data released; long-form (52k chars); source tier 1  
+   _why:_ theory; reproduction / replication; negative results / limitations; weights/data released; long-form (53k chars); source tier 1  
    > FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.
 
-2. **[How many neurons does a model use to store someone’s birthday?](https://transformer-circuits.pub/2026/birthyears/index.html)** — quality 63  
+8. **[Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)** — quality 52  
+   Mistral AI · 2026-12-22  
+   _why:_ reproduction / replication; contamination check; weights/data released; source tier 3; Hacker News: 1 submission, 1509 points  
+   > Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.
+
+9. **[How many neurons does a model use to store someone’s birthday?](https://transformer-circuits.pub/2026/birthyears/index.html)** — quality 63  
    Transformer Circuits · 2026-12-19  
    _why:_ ablations; mechanistic / causal analysis; reproduction / replication; contamination check; source tier 1  
    > Some facts have an interpretable neuron, but many can't be understood by looking at one neuron at a time.
 
-3. **[Open-Source Agent Evaluation Platform](https://metr.org/blog/2026-12-17-hawk/)** — quality 65  
-   METR · 2026-12-17  
-   _why:_ strong baselines; mechanistic / causal analysis; contamination check; source tier 1; shared on X by 1 account  
-   > METR maintains Hawk , an open-source AI evaluation platform: infrastructure for running large-scale and long-duration agentic evaluations, in which an AI model uses tools over many steps to complete a task. Hawk is already used by multiple organizations, including the EU AI…
-
-4. **[Towards Scalable Weight-Sparse Models](https://www.alignmentforum.org/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models)** — quality 54  
-   AI Alignment Forum · 2026-12-19  
-   _why:_ strong baselines; mechanistic / causal analysis; long-form (52k chars); source tier 2  
-   > TLDR We introduce SEAM (Sparse wEight Associative Memory), a weight-sparse sequence modeling architecture which maintains an forwards/backwards pass as network width is scaled. In preliminary experiments, SEAM outperforms data-matched weight-sparse transformers ( Gao et al.…
-
-5. **[Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)** — quality 56  
-   OpenAI · 2026-12-18  
-   _why:_ ablations; strong baselines; variance / significance; negative results / limitations; source tier 3; shared on X by 2 accounts  
-   > OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
-
-6. **[Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report)** — quality 70  
-   Anthropic Research · 2026-12-15  
-   _why:_ variance / significance; long-form (73k chars); source tier 1; shared on X by 1 account; Hacker News: 1 submission, 48 points  
-   > Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.
-
-7. **[Open-sourcing replications of 12 system card alignment evaluations](https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment)** — quality 56  
-   AI Alignment Forum · 2026-12-18  
-   _why:_ variance / significance; negative results / limitations; contamination check; long-form (36k chars); source tier 2  
-   > Research done as part of the Anthropic Fellows Program. Evaluations and data: safety-research/open_prosaic_evals Interactive website recommended! We’re sharing 12 model evaluations that cover a variety of prosaic misbehavior: dishonesty, deception, fabrication, and…
-
-8. **[Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)** — quality 59  
-   Hamel Husain · 2026-12-17  
-   _why:_ multiple benchmarks; controlled experiments; negative results / limitations; long-form (34k chars); source tier 2; Hacker News: 1 submission, 550 points ⚠ hype: agi  
-   > Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is…
-
-9. **[Testing the limits of inference scaling for research mathematics](https://epoch.ai/publications/inference-scaling-research-mathematics)** — quality 64  
-   Epoch AI (Publications) · 2026-12-16  
-   _why:_ variance / significance; controlled experiments; long-form (36k chars); source tier 1  
-   > We scaled inference budgets in three ways — more attempts, longer trajectories, and more agents working together — to test whether math capability gains would plateau. With longer trajectories and more agents, they did not.
-
-10. **[Are Chinese AI models distilled from American ones?](https://epoch.ai/publications/evidence-of-distillation)** — quality 56  
-   Epoch AI (Publications) · 2026-12-18  
-   _why:_ reproduction / replication; source tier 1  
-   > Across 131 models, Kimi K3 and GLM-5.3 write most like Claude Fable 5, while ByteDance models resemble only each other in writing.
-
-11. **[Beyond the bottleneck: Rapid AI prototyping with Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/)** — quality 52  
-   Google Research · 2026-12-18  
-   _why:_ strong baselines; multiple benchmarks; mechanistic / causal analysis; contamination check; source tier 2 ⚠ hype: revolutioniz  
-   > Health & Bioscience
-
-12. **[Why Europe’s search data sharing mandate puts users’ privacy at risk](https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/)** — quality 51  
-   Google Research · 2026-12-18  
-   _why:_ source tier 2; shared on X by 1 account  
+10. **[Embedding-free topic discovery in Google Shopping](https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/)** — quality 50  
+   Google Research · 2026-12-22  
+   _why:_ theory; mechanistic / causal analysis; negative results / limitations; contamination check; source tier 2 ⚠ hype: paradigm shift  
    > Machine Intelligence
+
+11. **[Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)** — quality 55  
+   anthropic.com · 2026-12-21  
+   _why:_ mechanistic / causal analysis; long-form (43k chars); source tier 3; shared on X by 2 accounts; Hacker News: 1 submission, 1288 points; in newsletters: AINews, Don't Worry About the Vase (Zvi)  
+   > More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
+
+12. **[A Code-Agnostic Streaming AI Decoder for Real-Time Quantum Error Correction](https://research.nvidia.com/publication/2026-12_code-agnostic-streaming-ai-decoder-real-time-quantum-error-correction)** — quality 47  
+   NVIDIA Research · 2026-12-22  
+   _why:_ strong baselines; mechanistic / causal analysis; negative results / limitations; source tier 2  
+   > A Code-Agnostic Streaming AI Decoder for Real-Time Quantum Error Correction Realizing fault-tolerant quantum computation will require accurate real-time decoders and ongoing code innovation. However, many decoders target just one code family, operate offline, or process every…
 
 
 ## Shared on X, in newsletters & on HN/Reddit (last 14 days)
 
-1. **[Progress on FlashProve: New features and improved efficiency](https://www.anthropic.com/research/progress-on-flashprove)** — quality 76  
+1. **[Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)** — quality 55  
+   METR · 2026-12-22  
+   _why:_ mechanistic / causal analysis; negative results / limitations; long-form (268k chars); source tier 1; shared on X by 1 account; Hacker News: 1 submission, 145 points ⚠ near-duplicate of a recent item (sim 0.65)  
+   > Download PDF Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal ; for this report, we elected to focus on four of the five questions in that scope ( details ).…
+
+2. **[Exploiting Activation Sparsity in Amazon Ergo](https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity)** — quality 56  
+   vLLM · 2026-12-22  
+   _why:_ variance / significance; source tier 2; shared on X by 1 account  
+   > Ergo’s ReLU² activations let specialized vLLM kernels skip unused expert weights, speeding up memory-bound decode by up to 16% on Hopper and Blackwell GPUs.
+
+3. **[Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude)** — quality 58  
+   Anthropic Research · 2026-12-21  
+   _why:_ source tier 1; shared on X by 4 accounts  
+   > We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.
+
+4. **[ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?](https://arxiv.org/abs/2612.33947)** — quality 58  
+   Deyao Hong, Yixuan Shi, Yuchun Chen et al. · 2026-12-21  
+   _why:_ ablations; code released; HF daily papers: 17 upvotes; 33-author team; shared on X by 1 account  
+   > Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict…
+
+5. **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** — quality 52  
+   Google DeepMind · 2026-12-22  
+   _why:_ source tier 2; shared on X by 2 accounts  
+   > An early assessment of Google DeepMind’s built-in security oversight agent.
+
+6. **[Progress on FlashProve: New features and improved efficiency](https://www.anthropic.com/research/progress-on-flashprove)** — quality 76  
    Anthropic Research · 2026-12-17  
-   _why:_ theory; reproduction / replication; negative results / limitations; weights/data released; long-form (52k chars); source tier 1  
+   _why:_ theory; reproduction / replication; negative results / limitations; weights/data released; long-form (53k chars); source tier 1  
    > FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.
 
-2. **[Open-Source Agent Evaluation Platform](https://metr.org/blog/2026-12-17-hawk/)** — quality 65  
+7. **[Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)** — quality 52  
+   Mistral AI · 2026-12-22  
+   _why:_ reproduction / replication; contamination check; weights/data released; source tier 3; Hacker News: 1 submission, 1509 points  
+   > Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.
+
+8. **[Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)** — quality 55  
+   anthropic.com · 2026-12-21  
+   _why:_ mechanistic / causal analysis; long-form (43k chars); source tier 3; shared on X by 2 accounts; Hacker News: 1 submission, 1288 points; in newsletters: AINews, Don't Worry About the Vase (Zvi)  
+   > More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
+
+9. **[An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update)** — quality 46  
+   OpenAI · 2026-12-22  
+   _why:_ mechanistic / causal analysis; source tier 3; shared on X by 3 accounts; Hacker News: 1 submission, 72 points ⚠ hype: unprecedented  
+   > OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
+
+10. **[Open-Source Agent Evaluation Platform](https://metr.org/blog/2026-12-17-hawk/)** — quality 65  
    METR · 2026-12-17  
    _why:_ strong baselines; mechanistic / causal analysis; contamination check; source tier 1; shared on X by 1 account  
    > METR maintains Hawk , an open-source AI evaluation platform: infrastructure for running large-scale and long-duration agentic evaluations, in which an AI model uses tools over many steps to complete a task. Hawk is already used by multiple organizations, including the EU AI…
 
-3. **[Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)** — quality 56  
+11. **[Introducing OpenAI Voyager](https://openai.com/index/voyager)** — quality 45  
+   OpenAI · 2026-12-21  
+   _why:_ strong baselines; mechanistic / causal analysis; contamination check; source tier 3; shared on X by 4 accounts; Hacker News: 1 submission, 644 points ⚠ hype: groundbreaking, remarkably, unprecedented  
+   > OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
+
+12. **[Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)** — quality 56  
    OpenAI · 2026-12-18  
    _why:_ ablations; strong baselines; variance / significance; negative results / limitations; source tier 3; shared on X by 2 accounts  
    > OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
-
-4. **[Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report)** — quality 70  
-   Anthropic Research · 2026-12-15  
-   _why:_ variance / significance; long-form (73k chars); source tier 1; shared on X by 1 account; Hacker News: 1 submission, 48 points  
-   > Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.
-
-5. **[Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)** — quality 59  
-   Hamel Husain · 2026-12-17  
-   _why:_ multiple benchmarks; controlled experiments; negative results / limitations; long-form (34k chars); source tier 2; Hacker News: 1 submission, 550 points ⚠ hype: agi  
-   > Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is…
-
-6. **[Why Europe’s search data sharing mandate puts users’ privacy at risk](https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/)** — quality 51  
-   Google Research · 2026-12-18  
-   _why:_ source tier 2; shared on X by 1 account  
-   > Machine Intelligence
-
-7. **[Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)** — quality 53  
-   OpenAI · 2026-12-18  
-   _why:_ multiple benchmarks; negative results / limitations; source tier 3; shared on X by 2 accounts; Hacker News: 1 submission, 480 points  
-   > GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.
-
-8. **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** — quality 57  
-   Arena Team, Anastasios N. Angelopoulos, Kai-Wei Chang et al. · 2026-12-16  
-   _why:_ mechanistic / causal analysis; reproduction / replication; weights/data released; senior author (h-index 165); 18-author team; shared on X by 1 account  
-   > How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI agents. To…
-
-9. **[When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM](https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce)** — quality 62  
-   vLLM · 2026-12-15  
-   _why:_ ablations; strong baselines; theory; long-form (33k chars); source tier 2; shared on X by 1 account  
-   > A trace blamed all-reduce in tensor-parallel vLLM. A transfer bound showed that the bytes could not explain the delay. The real causes were graph capture and th
-
-10. **[Introducing Inkling Interaction](https://thinkingmachines.ai/news/inkling-interaction/)** — quality 54  
-   thinkingmachines.ai · 2026-12-17  
-   _why:_ model-scale sweep; mechanistic / causal analysis; negative results / limitations; source tier 3; shared on X by 3 accounts; in newsletters: AINews, The Rundown AI  
-   > Inkling Interaction is a full-duplex model for real-time voice, video, and screen.
-
-11. **[Mistral 5. Nano and Flash](https://mistral.ai/news/mistral-5/)** — quality 51  
-   Mistral AI · 2026-12-17  
-   _why:_ multiple benchmarks; contamination check; source tier 3; Hacker News: 1 submission, 1692 points  
-   > 
-
-12. **[Introducing Claude Conjectures](https://www.anthropic.com/conjectures)** — quality 52  
-   anthropic.com · 2026-12-17  
-   _why:_ mechanistic / causal analysis; reproduction / replication; source tier 3; shared on X by 5 accounts; Hacker News: 1 submission, 594 points; in newsletters: AINews ⚠ hype: unprecedented  
-   > An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.
